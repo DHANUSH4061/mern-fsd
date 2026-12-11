@@ -1,0 +1,30 @@
+{
+  "name": "mern-fsd",
+  "version": "1.0.0",
+  "description": "MERN user management API",
+  "main": "1-MERN -USER MANAGEMENT EXERCISE/server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node \"1-MERN -USER MANAGEMENT EXERCISE/server.js\"",
+    "dev": "node --watch \"1-MERN -USER MANAGEMENT EXERCISE/server.js\"",
+    "test": "node --test"
+  },
+  "keywords": [
+    "mern",
+    "user-management",
+    "express",
+    "mongoose"
+  ],
+  "author": "DHANUSH4061",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mongoose": "^9.13.4"
+  }
+}
